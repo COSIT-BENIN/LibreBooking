@@ -17,7 +17,7 @@ return [
         ##########################
 
         # The public name of the application
-        'app.title' => 'LibreBooking',
+        'app.title' => 'ENSET Booking',
 
         # The public name of the application
         'app.debug' => false,
@@ -107,13 +107,13 @@ return [
             'hostspec' => '127.0.0.1',
 
             # Database name
-            'name' => 'librebooking',
+            'name' => 'grr',
 
             # Database username with access to the librebooking database
-            'user' => 'lb_user',
+            'user' => 'root',
 
             # Database password for the user
-            'password' => 'password',
+            'password' => '',
 
         ],
 
